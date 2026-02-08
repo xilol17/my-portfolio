@@ -1,0 +1,36 @@
+{
+  "name": "Ng Tian Xi",
+  "role": "Software Engineer & Full Stack Developer",
+  "bio": "Specializing in high-performance web applications, internal enterprise systems, and network infrastructure. Bridging the gap between complex backend logic and intuitive user interfaces.",
+  "email": "xilloll69@gmail.com",
+  "socials": {
+    "github": "https://github.com/xilol17",
+    "linkedin": "https://www.linkedin.com/in/tian-xi-ng-1497b1297",
+    "whatsapp": "https://wa.me/60174297938"
+  },
+  "skills": [
+    "Next.js", "React", "TypeScript", "Node.js", 
+    "Mobile Webview (Android/iOS)", "Flutter",
+    "Linux (NextCloud)", "PostgreSQL"
+  ],
+  "timeline": [
+    {
+      "year": "Mar 2025 - Present (Est. 2028)",
+      "title": "Bachelor of Computer Science (Software Engineering) with Honours",
+      "company": "UMPSA (Universiti Malaysia Pahang Al-Sultan Abdullah)",
+      "description": "Direct Entry Intake. Focusing on advanced software architecture, algorithm optimization, and enterprise-level system design."
+    },
+    {
+      "year": "Aug 2024 - Jan 2025",
+      "title": "Software Engineering Intern",
+      "company": "Advantech Co. Malaysia Sdn Bhd (Penang)",
+      "description": "Developed an internal Project Tracking System (Web & Mobile) for sales management. Deployed on-premise NextCloud (172.x subnet) for secure file sharing. Led the server room renovation, including switch installation and network segmentation (VLANs for Users, IoT, and Servers)."
+    },
+    {
+      "year": "Aug 2022 - Feb 2025",
+      "title": "Diploma in Computer Science",
+      "company": "UMPSA (Universiti Malaysia Pahang Al-Sultan Abdullah)",
+      "description": "Completed Final Year Project: 'UMPSA Event Management System'. Built a solid foundation in programming, database management, and networking."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p1",
+    "title": "企业销售项目追踪系统",
+    "category": "企业级系统",
+    "description": "响应式 Web 系统，适配 PC 与移动端。使用 WebView 封装为 Android APK 和 iOS 应用 (App Store Connect 内部上传)，用于销售团队实时汇报项目进度。",
+    "techStack": ["Node.js", "WebView", "混合开发", "内部 API"],
+    "repoLink": ""
+  },
+  {
+    "id": "p2",
+    "title": "UMPSA 校园活动管理平台",
+    "category": "Web 应用 (FYP)",
+    "description": "专为校内学生设计的活动发布与票务平台。解决了校园活动信息碎片化的问题，支持活动浏览与在线售票功能。",
+    "techStack": ["Web 开发", "数据库设计"],
+    "repoLink": ""
+  },
+  {
+    "id": "p3",
+    "title": "企业私有云与网络重构",
+    "category": "运维 & 网络架构",
+    "description": "在局域网 (172.x) 部署 NextCloud 实现安全文件共享。翻新服务器机房并重新划分网段：192.168.0.x (用户), 1.x (IoT/电视), 2.x (服务器)。",
+    "techStack": ["NextCloud", "Linux", "交换机配置", "子网划分"],
+    "repoLink": ""
+  },
+  {
+    "id": "p4",
+    "title": "HR 简历分析助手",
+    "category": "自动化工具",
+    "description": "帮助人力资源部门通过数字化方式上传、分析和存储简历，显著减少人工录入的工作量。",
+    "techStack": ["自动化脚本", "文件处理", "内部工具"],
+    "repoLink": ""
+  }
+]

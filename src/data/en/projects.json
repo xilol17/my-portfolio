@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p1",
+    "title": "Enterprise Sales Project Tracker",
+    "category": "Corporate System",
+    "description": "A responsive web-based system for tracking sales progress. Wrapped as Android APK and iOS (App Store Connect) for internal distribution. Features real-time reporting and mobile-optimized UI.",
+    "techStack": ["Node.js", "WebView", "Mobile Wrapper", "Internal API"],
+    "repoLink": ""
+  },
+  {
+    "id": "p2",
+    "title": "UMPSA Event Management Hub",
+    "category": "Web Application (FYP)",
+    "description": "A centralized platform for university students to publish events and sell tickets. Solved the fragmentation of campus event information and streamlined ticketing processes.",
+    "techStack": ["Web Development", "Database Design"],
+    "repoLink": ""
+  },
+  {
+    "id": "p3",
+    "title": "Internal Cloud & Network Infrastructure",
+    "category": "DevOps & Networking",
+    "description": "Deployed self-hosted NextCloud on secure LAN (172.x). Revamped server room infrastructure with network segmentation: 192.168.0.x (Users), 1.x (IoT/TVs), and 2.x (Servers).",
+    "techStack": ["NextCloud", "Linux", "Network Switching", "Subnetting"],
+    "repoLink": ""
+  },
+  {
+    "id": "p4",
+    "title": "HR Resume Analyzer",
+    "category": "Automation Tool",
+    "description": "A digitization tool for the HR department to upload, analyze, and store resumes efficiently, reducing manual data entry workload.",
+    "techStack": ["Automation", "File Processing", "Internal Tool"],
+    "repoLink": ""
+  }
+]

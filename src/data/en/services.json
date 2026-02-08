@@ -1,0 +1,20 @@
+[
+  {
+    "id": "s1",
+    "title": "Mobile App Development",
+    "description": "Building native-quality iOS and Android applications using Flutter. Single codebase efficiency with seamless UI/UX performance.",
+    "iconName": "Smartphone"
+  },
+  {
+    "id": "s2",
+    "title": "Full Stack Web Solutions",
+    "description": "End-to-end web application development using Next.js, Node.js and TypeScript. From interactive frontend to secure backend and database integration.",
+    "iconName": "Layout"
+  },
+  {
+    "id": "s3",
+    "title": "Enterprise System & APIs",
+    "description": "Custom internal management systems (CRM, Dashboards) and robust RESTful API architecture. Digitizing business workflows for efficiency.",
+    "iconName": "Server"
+  }
+]

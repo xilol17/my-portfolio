@@ -1,0 +1,36 @@
+{
+  "name": "洪天熙",
+  "role": "软件工程师 & 全栈开发者",
+  "bio": "专注于高性能 Web 应用、企业级内部系统开发以及网络基础设施搭建。擅长从底层网络配置到上层应用开发的端到端解决方案。",
+  "email": "xilloll69@gmail.com",
+  "socials": {
+    "github": "https://github.com/xilol17",
+    "linkedin": "https://www.linkedin.com/in/tian-xi-ng-1497b1297",
+    "whatsapp": "https://wa.me/60174297938"
+  },
+  "skills": [
+    "Next.js", "React", "TypeScript", "Node.js", 
+    "Mobile Webview (Android/iOS)", "Flutter",
+    "Linux (NextCloud)", "PostgreSQL"
+  ],
+  "timeline": [
+    {
+      "year": "2025年3月 - 至今 (预计2028)",
+      "title": "计算机科学学士 (软件工程) 荣誉学位",
+      "company": "UMPSA (彭亨苏丹阿都拉大学)",
+      "description": "直升入学 (Direct Entry)。专注于高级软件架构、算法优化及企业级系统设计。"
+    },
+    {
+      "year": "2024年8月 - 2025年1月",
+      "title": "软件工程实习生",
+      "company": "Advantech Co. Malaysia Sdn Bhd (槟城分行)",
+      "description": "开发企业级项目追踪系统 (Web & 移动端) 以优化销售管理。部署私有云 NextCloud (172.x 网段)。主导服务器机房翻新，包括交换机部署及网络分段 (用户/IoT/服务器独立网段)。"
+    },
+    {
+      "year": "2022年8月 - 2025年2月",
+      "title": "计算机科学文凭 (Diploma)",
+      "company": "UMPSA (彭亨苏丹阿都拉大学)",
+      "description": "完成毕业设计：'UMPSA 校园活动管理系统'。在编程、数据库管理及计算机网络方面打下坚实基础。"
+    }
+  ]
+}

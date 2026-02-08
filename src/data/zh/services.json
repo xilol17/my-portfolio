@@ -1,0 +1,20 @@
+[
+  {
+    "id": "s1",
+    "title": "移动端应用开发",
+    "description": "使用 Flutter 构建原生级体验的 iOS 和 Android 应用。一套代码双端运行，为您提供高效、流畅的用户体验。",
+    "iconName": "Smartphone"
+  },
+  {
+    "id": "s2",
+    "title": "全栈 Web 解决方案",
+    "description": "基于 Next.js， Node.js 和 TypeScript 的端到端开发。涵盖从高性能前端交互到安全后端逻辑与数据库集成的完整交付。",
+    "iconName": "Layout"
+  },
+  {
+    "id": "s3",
+    "title": "企业系统与 API 定制",
+    "description": "开发企业内部管理系统（如 CRM、数据仪表盘）及高并发 RESTful API。助力企业实现业务流程数字化与自动化。",
+    "iconName": "Server"
+  }
+]
