@@ -33,9 +33,9 @@ export default function Home() {
               <p className="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-400 mb-8">{profile.bio}</p>
               
               {/* 👇 建议在这里加一个 Resume 下载按钮 */}
-              <a href="/resume.pdf" download className="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors shadow-lg shadow-blue-500/30">
+              {/* <a href="/resume.pdf" download className="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors shadow-lg shadow-blue-500/30">
                  Download Resume / CV
-              </a>
+              </a> */}
            </motion.div>
         </section>
 
